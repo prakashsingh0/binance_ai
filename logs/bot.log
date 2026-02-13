@@ -1,0 +1,5 @@
+2026-02-12 13:08:45,519 | ERROR | trading_bot | 'NoneType' object has no attribute 'encode'
+2026-02-12 13:09:17,753 | ERROR | trading_bot | 'NoneType' object has no attribute 'encode'
+2026-02-12 13:10:35,511 | ERROR | trading_bot | 'NoneType' object has no attribute 'encode'
+2026-02-12 13:13:21,381 | ERROR | trading_bot | 'NoneType' object has no attribute 'encode'
+2026-02-12 14:42:46,047 | ERROR | trading_bot | 'NoneType' object has no attribute 'encode'
